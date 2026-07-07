@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+tqdm
+torch
+scipy
+einops
+xgboost
